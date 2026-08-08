@@ -1,0 +1,6 @@
+0000000000000000000000000000000000000000 e44699758577044fbb205aa22ddd79d73c10d302 100 km/h <alialemi.droid21@gmail.com> 1785404706 +0330	commit (initial): Initial commit
+e44699758577044fbb205aa22ddd79d73c10d302 5264ab5c8e9f41b26c32ced0e109ebd2067948eb 100 km/h <alialemi.droid21@gmail.com> 1785404786 +0330	commit: init project
+5264ab5c8e9f41b26c32ced0e109ebd2067948eb 90fd095dfcdd88834faf8881174fc443e2cab15f 100 km/h <alialemi.droid21@gmail.com> 1785422394 +0330	commit: connect to service register
+90fd095dfcdd88834faf8881174fc443e2cab15f a9517c2df464de3b90d679263acd35732494d626 100 km/h <alialemi.droid21@gmail.com> 1785423100 +0330	commit: unregister
+a9517c2df464de3b90d679263acd35732494d626 4cf402f228f51661a2ac2b5d56ff978f77e26e92 100 km/h <alialemi.droid21@gmail.com> 1785488452 +0330	commit: add logic and data
+4cf402f228f51661a2ac2b5d56ff978f77e26e92 7de358e9e1b92a968ed5d18d2e7eb65e4026dd1b 100 km/h <alialemi.droid21@gmail.com> 1786197207 +0330	commit: create project and make static path and run service on random port and connect to service register and add backend
